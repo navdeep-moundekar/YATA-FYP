@@ -503,4 +503,4 @@ Inspired by the Ouroboros, YATA attacks repositories, heals proven weaknesses, a
 
 ---
 
-Built by Team Seasaw.
+Built by Team YATA Members :Aarsh Chauhan, Nishant Kale, Navdeep Moundekar, Sarthak Dhamande, Vivek Dhole.
