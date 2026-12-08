@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yata"
+version = "0.9.9"
+description = "YATA (Yet Another Threat Antagonist)"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "Flask>=3.0,<4.0",
+    "rich>=13.7,<14.0",
+    "requests>=2.31,<3.0",
+    "openai>=2.41,<3.0",
+    "InquirerPy>=0.3.4",
+    "python-dotenv>=1.0,<2.0",
+    "textual>=8.2,<9.0"
+]
+
+[project.scripts]
+yata = "yata:main"
+
+[tool.setuptools]
+py-modules = ["yata", "blue_agent", "red_agent", "verifier", "report_generator", "llm_client", "attack_library", "fallback_patches", "learner_agent", "mutator_agent", "js_detectors", "js_patches", "js_runtime", "chat_agent", "tool_output", "sandbox"]
+packages = ["commands", "recon", "tui", "tui.widgets", "tui.screens"]
